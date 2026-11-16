@@ -8,6 +8,13 @@
 
 > **End-to-End Retail BI & Strategic Expansion Analytics**: Unifying **PostgreSQL / MySQL analytical modeling** to evaluate urban market demographics and prioritize retail store openings with an interactive **Power BI Enterprise Dashboard** monitoring 149,116 point-of-sale transactions across NYC flagship retail locations.
 
+[![Executive Project Report](https://img.shields.io/badge/Project_Report-Official_PDF_Handover-emerald?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Coffee_Shop_Sales_Expansion_Project_Report.pdf)
+[![Technical Handover MD](https://img.shields.io/badge/Documentation-Technical_Handover_MD-blue?style=for-the-badge&logo=markdown&logoColor=white)](./PROJECT_REPORT.md)
+
+> 📄 **Official Technical Handover & Complete Project Report:**
+> - 📥 **[Download Complete Executive Project Report (PDF)](./Coffee_Shop_Sales_Expansion_Project_Report.pdf)**
+> - 📖 **[Read Full End-to-End Technical Documentation (Markdown)](./PROJECT_REPORT.md)**
+
 ---
 
 ## 📌 Executive Summary
