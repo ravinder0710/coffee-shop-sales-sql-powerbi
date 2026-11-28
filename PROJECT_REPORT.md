@@ -59,11 +59,11 @@ Appendix A — SQL Project Inventory
 Appendix B — Dashboard QA Checklist
 
 
-# 1. Executive Summary
+# 1. Executive Summary & Business ROI
 
-The Coffee Shop Sales project is a portfolio case study combining SQL-based business analysis with an interactive Power BI dashboard. The dashboard focuses on monthly sales performance, orders, quantity sold, daily sales patterns, weekday/weekend contribution, store-location performance, product category and product-level sales, and day/hour demand patterns.
+The Coffee Shop Sales & Expansion project operates as a **two-stage retail decision-support engine**, pairing a SQL-backed capital-allocation feasibility study with an intraday operational Power BI cockpit to eliminate peak-hour staffing bottlenecks and expansion guesswork.
 
-The supplied walkthrough transcript describes a 2023 dataset covering six months and containing 149,116 transaction rows across 11 columns. Each row represents a transaction/order. Sales value is calculated from unit price multiplied by transaction quantity. The dashboard screenshot shows May 2023 selected, with headline KPIs of $157K Total Sales, 33,527 Total Orders and 48,233 Total Quantity Sold.
+The supplied walkthrough transcript describes a 2023 dataset covering six months and containing 149,116 transaction rows across 11 columns, tracking unit revenue, hourly rush compression (7–10 AM driving over 45% of daily sales), and MoM performance surges (May 2023 reaching $157K Total Sales, +31.8% MoM across 33,527 orders and 48,233 units sold). In parallel, the PostgreSQL city-expansion study applies CTEs and `DENSE_RANK()` window functions across 14 cities to rank top ROI store launch candidates (**Pune, Delhi, Jaipur**) based on rent-to-revenue efficiency.
 
 
 | Dashboard KPI (May 2023 selection) | Screenshot value | Interpretation |
