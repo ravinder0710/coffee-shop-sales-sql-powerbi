@@ -1,6 +1,7 @@
 # ☕ Retail Expansion Capital-Allocation & Footfall Decision Engine (SQL + Power BI)
 ### PostgreSQL Window-Function Market Scoring • Peak Labor Scheduling • 149K POS Transactions
 
+[![Live Case Study](https://img.shields.io/badge/Live_Case_Study-ravinder0710.github.io-0A66C2?style=for-the-badge&logo=googlechrome&logoColor=white)](https://ravinder0710.github.io/coffee-project.html)
 [![Power BI Desktop](https://img.shields.io/badge/Power_BI_Desktop-2024-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-15.0+-336791?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![MySQL](https://img.shields.io/badge/MySQL-8.0+-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com/)
@@ -296,45 +297,13 @@ coffee-shop-sales-sql-powerbi/
 
 ---
 
-## 👨‍💻 Author & Contact
+## 👨‍💼 Author & Contact
 
 **Ravinder Gupta**  
-*Data Analyst | SQL · Power BI · DAX · Excel · Python*
+*Independent Analytics Consultant | Data & BI Analyst*  
 
-* 📧 **Email**: [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)
-* 💼 **GitHub**: [github.com/ravinder0710](https://github.com/ravinder0710)
-* 📍 **Location**: Gurugram (Delhi-NCR), India
-
----
-*Created with passion for clean code, actionable business insights, and executive-ready data visualization.*
-
-
----
-
-## 📂 Repository Structure
-```text
-coffee-shop-sales-sql-powerbi/
-│
-├── COFFEE_SHOP_SALES_PROJECT.pbix                                    # Master Power BI Interactive Dashboard
-├── Monday_Coffee_SQL_Data_Analysis_Project.sql                       # 10 Production SQL Expansion & Optimization Queries
-│
-├── data/                                                             # Relational POS transaction datasets
-│   ├── city.csv                                                      # 14 Indian Metro Markets demographic & coffee stats
-│   ├── customers.csv                                                 # Customer registrations & loyalty profiles
-│   ├── products.csv                                                  # SKU catalog, categories, and unit price
-│   └── sales.csv                                                     # 149,116 Granular point-of-sale transactions
-│
-├── assets/                                                           # Visual assets & recommendations
-│   ├── coffee_shop_sales_dashboard.png                               # View 1: Executive POS Sales Performance Dashboard
-│   ├── coffee_shop_tooltip_calendar.png                              # View 2: Daily Sales Heatmap Tooltip
-│   ├── coffee_shop_tooltip_day_hour.png                              # View 3: Peak Rush Hourly Footfall Tooltip
-│   ├── expansion_objectives.png                                      # Strategic Business Expansion Blueprint
-│   ├── expansion_recommendations.png                                 # Multi-City Ranking & Market Recommendation
-│   ├── monday_coffee_banner.png                                      # Repository Header Banner
-│   └── Solutions_reference.sql                                       # Alternative query benchmark references
-│
-├── data_architecture_pipeline.png                                    # Multi-City Analytics & SQL Processing Pipeline
-├── requirements.txt                                                  # Environment prerequisites
-├── .gitignore                                                        # Ignores temp files, Power BI temp caches
-└── README.md                                                         # Master technical report & business expansion roadmap
-```
+- 📍 **Location:** Gurugram (Delhi-NCR), India  
+- 🌐 **Portfolio:** [ravinder0710.github.io](https://ravinder0710.github.io)  
+- 💼 **LinkedIn:** [linkedin.com/in/ravinder-gupta-da](https://www.linkedin.com/in/ravinder-gupta-da)  
+- 📧 **Email:** [iamravindergupta17@gmail.com](mailto:iamravindergupta17@gmail.com)  
+- 🐙 **GitHub:** [github.com/ravinder0710](https://github.com/ravinder0710)
